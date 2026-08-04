@@ -1,0 +1,12 @@
+uid: REQ-0002
+type: requirement
+status: draft
+title: Find a book by title or author
+text: A member searches the catalogue by title or author and sees whether a copy
+  is on the shelf.
+normative: true
+links:
+- target: INT-0002
+  type: derives_from
+attrs:
+  origin: human

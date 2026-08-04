@@ -1,0 +1,11 @@
+uid: TEST-0003
+type: test
+status: draft
+title: Borrowing a shelved copy sets a due date
+text: Given a shelved copy, borrowing it marks it on loan and reports a due date.
+normative: true
+links:
+- target: REQ-0003
+  type: verifies
+attrs:
+  origin: human

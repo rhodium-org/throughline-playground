@@ -1,0 +1,11 @@
+uid: REQ-0003
+type: requirement
+status: draft
+title: Borrow a copy that is on the shelf
+text: A member borrows an available copy and is told when it is due back.
+normative: true
+links:
+- target: INT-0002
+  type: derives_from
+attrs:
+  origin: human

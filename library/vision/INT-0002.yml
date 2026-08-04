@@ -1,0 +1,9 @@
+uid: INT-0002
+type: intent
+status: draft
+title: Borrow a book without needing a person or an installation
+text: A member finds a book, borrows it and returns it without a member of staff
+  being present, and without installing anything of their own.
+normative: true
+attrs:
+  origin: human
