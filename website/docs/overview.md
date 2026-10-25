@@ -23,6 +23,7 @@ Delete anything here you do not need — the starter is a runway, not a fixture.
 | UID | Type | Status | Title |
 |---|---|---|---|
 | REQ-0001 | requirement | approved | First requirement |
+| REQ-0002 | requirement | draft | Show opening hours on every page |
 <!-- tl:end -->
 
 ## Non-functional requirements
@@ -49,4 +50,5 @@ Each requirement, what it grounds up to, and what verifies it.
 | UID | Title | Traces to | Verified by |
 |---|---|---|---|
 | REQ-0001 | First requirement | INT-0001 | TEST-0001 |
+| REQ-0002 | Show opening hours on every page | INT-0001 | — |
 <!-- tl:end -->
