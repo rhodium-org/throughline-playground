@@ -1,6 +1,6 @@
 uid: TEST-0001
 type: test
-status: approved
+status: proposed
 title: Verifies the first requirement
 text: Describe how REQ-0001 is checked. This verifies link satisfies the coverage
   rule declared in throughline.toml.

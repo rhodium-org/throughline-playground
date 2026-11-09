@@ -1,6 +1,6 @@
 uid: NFR-0001
 type: nfr
-status: approved
+status: proposed
 title: First quality attribute
 text: State a quality the system shall have (performance, security, usability), then
   replace this.

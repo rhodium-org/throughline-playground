@@ -1,6 +1,6 @@
 uid: REQ-0002
 type: requirement
-status: draft
+status: proposed
 title: Show opening hours on every page
 text: Every page shows the current opening hours, including on the day they change.
 normative: true

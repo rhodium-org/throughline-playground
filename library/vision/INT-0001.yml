@@ -1,6 +1,6 @@
 uid: INT-0001
 type: intent
-status: approved
+status: proposed
 title: Deliver Example
 text: Describe the outcome this project exists to create. Every requirement below
   grounds back to this intent.

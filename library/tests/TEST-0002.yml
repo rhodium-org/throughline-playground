@@ -1,6 +1,6 @@
 uid: TEST-0002
 type: test
-status: draft
+status: proposed
 title: Searching by title finds a shelved copy
 text: Given a catalogue holding one shelved copy of a title, searching for that title
   reports it as available.

@@ -1,6 +1,6 @@
 uid: REQ-0001
 type: requirement
-status: approved
+status: proposed
 title: First requirement
 text: State something the system shall do, then replace this with a real requirement.
 normative: true

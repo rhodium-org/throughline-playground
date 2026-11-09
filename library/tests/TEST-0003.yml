@@ -1,6 +1,6 @@
 uid: TEST-0003
 type: test
-status: draft
+status: proposed
 title: Borrowing a shelved copy sets a due date
 text: Given a shelved copy, borrowing it marks it on loan and reports a due date.
 normative: true

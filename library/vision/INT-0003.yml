@@ -1,6 +1,6 @@
 uid: INT-0003
 type: intent
-status: draft
+status: proposed
 title: Added by the push check
 text: ''
 normative: true
